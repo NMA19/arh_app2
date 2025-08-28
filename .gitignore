@@ -1,0 +1,15 @@
+# Ignore environment files
+.env
+
+# Flutter/Dart specific
+.dart_tool/
+.packages
+.pub-cache/
+build/
+ios/Flutter/.last_build_id
+flutter_export_environment.sh
+
+# Backend typical ignores (adjust if needed)
+node_modules/
+dist/
+.env.local
